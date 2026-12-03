@@ -1,0 +1,9 @@
+{
+  "name": "studyai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StudyAI Day 1 project: sample student and task data models",
+  "scripts": {
+    "start": "node server/data/sampleData.js"
+  }
+}
